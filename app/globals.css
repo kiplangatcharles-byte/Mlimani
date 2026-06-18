@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  /* ─── Brand colors — exact hex values from BRAND.md ─────────────────────
+     Rename notes: BRAND.md "Text" → copy, "Border" → stroke
+     (avoids Tailwind utility prefix collisions: text-copy, border-stroke)  */
+  --color-ink:        #0E1A2B;   /* Heading / dark text */
+  --color-sky:        #0A6EBD;   /* Primary brand / all CTA buttons */
+  --color-sky-light:  #D6EEFF;   /* Tag / badge backgrounds */
+  --color-gold:       #C9912A;   /* Stat highlights / featured callouts */
+  --color-gold-light: #FDF4E3;   /* Secondary tag / badge backgrounds */
+  --color-mist:       #F4F7FB;   /* Alternating section backgrounds */
+  --color-copy:       #2C3E50;   /* Default body copy */
+  --color-sub:        #5A6A7A;   /* Captions / muted text */
+  --color-stroke:     #DDE5EF;   /* Card / input borders / dividers */
+
+  /* ─── Typography ─────────────────────────────────────────────────────────
+     Temporary pairing: Plus Jakarta Sans (headings) + Inter (body).
+     To swap in real brand fonts, change ONLY these two variables —
+     no individual component edits required.                                 */
+  --font-heading: var(--font-plus-jakarta);
+  --font-body:    var(--font-inter);
+
+  /* Tailwind built-in font slots mapped to brand tokens */
+  --font-sans:    var(--font-body);
+  --font-display: var(--font-heading);
+
+  /* ─── Type scale ─────────────────────────────────────────────────────────*/
+  --text-xs:   0.75rem;    /* 12px — captions, step labels, stat labels */
+  --text-sm:   0.875rem;   /* 14px — small body, nav links */
+  --text-base: 1rem;       /* 16px — body copy */
+  --text-lg:   1.125rem;   /* 18px — lead text, card body */
+  --text-xl:   1.25rem;    /* 20px — H3 / card titles */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px — H2 section headers */
+  --text-4xl:  2.25rem;    /* 36px — H1 mobile */
+  --text-5xl:  3rem;       /* 48px — H1 desktop */
+
+  /* ─── Breakpoints (exact values from DEV-BRIEF.md Section 4) ────────────
+     mobile ≤480px (base, no prefix)
+     tablet 481–1024px  → tablet: prefix
+     desktop 1025px+    → desktop: prefix
+     Card grid usage:   grid-cols-1 tablet:grid-cols-2 desktop:grid-cols-3   */
+  --breakpoint-tablet:  481px;
+  --breakpoint-desktop: 1025px;
+
+  /* ─── Border radius ──────────────────────────────────────────────────────*/
+  --radius-card:   0.75rem;
+  --radius-button: 0.5rem;
+  --radius-badge:  9999px;
+}
+
+/* ─── Base styles — inside @layer base so Tailwind utilities can override ─── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+    color: var(--color-copy);
+    background-color: #ffffff;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+    color: var(--color-ink);
+    line-height: 1.2;
+  }
+}

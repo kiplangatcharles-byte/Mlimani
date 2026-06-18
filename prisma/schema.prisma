@@ -1,0 +1,62 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model AdminUser {
+  id             String   @id @default(cuid())
+  email          String   @unique
+  hashedPassword String
+  name           String
+  createdAt      DateTime @default(now())
+}
+
+model Event {
+  id              String   @id @default(cuid())
+  title           String
+  date            DateTime
+  description     String
+  link            String?
+  countryCode     String?
+  audience        String?
+  keyTakeaways    String?
+  speakerName     String?
+  speakerTitle    String?
+  speakerPhotoUrl String?
+  speakerBio      String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model Job {
+  id                   String   @id @default(cuid())
+  jobRef               String?
+  title                String
+  location             String
+  employmentType       String
+  pay                  String
+  registrationRequired Boolean  @default(false)
+  visaSponsorship      Boolean  @default(false)
+  department           String?
+  industry             String?
+  experienceLevel      String?
+  workModel            String?
+  description          String
+  link                 String?
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+}
+
+model Testimonial {
+  id        String   @id @default(cuid())
+  quote     String
+  name      String
+  role      String
+  route     String
+  photoUrl  String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

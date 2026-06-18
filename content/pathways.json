@@ -1,0 +1,192 @@
+[
+  {
+    "name": "NCLEX USA",
+    "slug": "nclex-usa",
+    "countryCode": "US",
+    "imagePosition": "top",
+    "steps": [
+      "Eligibility Assessment",
+      "NCLEX Application",
+      "Authorization to Test (ATT)",
+      "Exam Scheduling",
+      "Quick Result Service"
+    ],
+    "related_courses": ["nclex-online-review"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "NCLEX Canada",
+    "slug": "nclex-canada",
+    "countryCode": "CA",
+    "imagePosition": "top",
+    "steps": [
+      "BCCNM, CNO, CRNA, NSCN Registration",
+      "Educational Credential Assessment (ECA)",
+      "Eligibility Assessment",
+      "Authorization to Test (ATT)",
+      "Exam Scheduling"
+    ],
+    "related_courses": ["cba-sla-prep"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "NMC-UK",
+    "slug": "nmc-uk",
+    "countryCode": "GB",
+    "imagePosition": "top",
+    "steps": [
+      "Eligibility Assessment",
+      "NMC Application",
+      "CBT Scheduling",
+      "OSCE Booking",
+      "NMC PIN Activation"
+    ],
+    "related_courses": ["nmc-cbt", "uk-osce"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "AURN Program",
+    "slug": "aurn-program",
+    "countryCode": "AU",
+    "imagePosition": "top",
+    "steps": [
+      "AHPRA Registration",
+      "NCLEX Eligibility",
+      "OSCE Eligibility",
+      "English Exam Booking",
+      "Criminal Background Check",
+      "License Registration"
+    ],
+    "related_courses": ["osce-australia"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "Ireland RN",
+    "slug": "ireland-rn",
+    "countryCode": "IE",
+    "imagePosition": "top",
+    "steps": [
+      "NMBI Registration Guidance",
+      "Decision Letter",
+      "IELTS/OET Exam Booking",
+      "Aptitude Test Booking",
+      "Post-NMBI PIN Support"
+    ],
+    "related_courses": ["english-proficiency"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "New Zealand RN",
+    "slug": "new-zealand-rn",
+    "countryCode": "NZ",
+    "imagePosition": "top",
+    "steps": [
+      "Credential Verification",
+      "NCNZ Registration Guidance",
+      "IQN Exam and OSCE Booking"
+    ],
+    "related_courses": ["nz-iqn-prep"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "Germany Nursing Program",
+    "slug": "germany-nursing",
+    "countryCode": "DE",
+    "imagePosition": "top",
+    "steps": [
+      "Eligibility Assessment",
+      "Anerkennung / Recognition Guidance",
+      "Coaching and Mentorship",
+      "Application Support",
+      "OSD & GOETTE Exams Booking",
+      "Interview Preparation",
+      "Placement Support"
+    ],
+    "related_courses": ["german-language"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "Pflege Ausbildung",
+    "slug": "pflege-ausbildung",
+    "countryCode": "DE",
+    "imagePosition": "top",
+    "steps": [
+      "Eligibility Assessment",
+      "Coaching and Mentorship",
+      "Document Review",
+      "Application Support",
+      "Interview Preparation",
+      "Placement Assistance"
+    ],
+    "related_courses": ["german-language"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "Dubai Health Authority (DHA Dubai)",
+    "slug": "dha-dubai",
+    "countryCode": "AE",
+    "imagePosition": "top",
+    "steps": [
+      "Dataflow Verification",
+      "Prometric Exam Scheduling",
+      "DHA Registration",
+      "DHA Eligibility"
+    ],
+    "related_courses": ["prometric-uae-qatar"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "DOH Abu Dhabi",
+    "slug": "doh-abu-dhabi",
+    "countryCode": "AE",
+    "imagePosition": "top",
+    "steps": [
+      "Dataflow Verification",
+      "Exam Eligibility",
+      "Authorization to Test (ATT)",
+      "Pearson VUE Exam Scheduling"
+    ],
+    "related_courses": ["prometric-uae-qatar"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "MOH UAE",
+    "slug": "moh-uae",
+    "countryCode": "AE",
+    "imagePosition": "top",
+    "steps": [
+      "Dataflow Verification",
+      "Exam Eligibility Request",
+      "Prometric Exam Scheduling"
+    ],
+    "related_courses": ["prometric-uae-qatar", "mohap-preparation"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "MOPH Qatar",
+    "slug": "moph-qatar",
+    "countryCode": "QA",
+    "imagePosition": "top",
+    "steps": [
+      "Dataflow Verification",
+      "Prometric Exam Scheduling",
+      "Prometric Exam Training"
+    ],
+    "related_courses": ["prometric-uae-qatar"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "SCFHS KSA",
+    "slug": "scfhs-ksa",
+    "countryCode": "SA",
+    "imagePosition": "top",
+    "steps": [
+      "Dataflow Verification",
+      "Mumaris Plus",
+      "SNLE Exam Scheduling",
+      "SNLE Exam Prep"
+    ],
+    "related_courses": ["saudi-licensing-ksa"],
+    "cta_label": "Apply Now"
+  }
+]

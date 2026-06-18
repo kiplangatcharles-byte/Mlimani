@@ -1,0 +1,144 @@
+[
+  {
+    "name": "NCLEX Online Review",
+    "slug": "nclex-online-review",
+    "imagePosition": "top",
+    "features": [
+      "Online Prep",
+      "Cohort and Self-Paced Options",
+      "Flexible Class Schedules",
+      "Live Interactive Classes"
+    ],
+    "stat_highlight": "99% Passing Rate",
+    "related_pathways": ["nclex-usa"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "OSCE Australia",
+    "slug": "osce-australia",
+    "imagePosition": "top",
+    "features": [
+      "Expert OSCE Prep with Nurse Growth Academy (NGA)",
+      "Flexible Online and Hybrid Packages"
+    ],
+    "stat_highlight": null,
+    "related_pathways": ["aurn-program"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "NMC-CBT",
+    "slug": "nmc-cbt",
+    "imagePosition": "top",
+    "features": [
+      "Online Training across Adult, Children, Mental Health Nursing, and Midwifery",
+      "UK-Trained Educators"
+    ],
+    "stat_highlight": "100% Pass Rate",
+    "related_pathways": ["nmc-uk"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "UK OSCE",
+    "slug": "uk-osce",
+    "imagePosition": "top",
+    "features": [
+      "Live Interactive Classes across Adult, Children, Mental Health Nursing, and Midwifery",
+      "UK-Trained Educators"
+    ],
+    "stat_highlight": null,
+    "related_pathways": ["nmc-uk"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "CBA and SLA Prep",
+    "slug": "cba-sla-prep",
+    "imagePosition": "top",
+    "features": [
+      "Self-Study and Guided Options via Inspired Global Assessments",
+      "In collaboration with Nursing Collective Canada and Delfine Kapinga",
+      "Mandatory for BCCNM Registration"
+    ],
+    "stat_highlight": null,
+    "related_pathways": ["nclex-canada"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "NZ-IQN Theory and OSCE Prep",
+    "slug": "nz-iqn-prep",
+    "imagePosition": "top",
+    "features": [
+      "Online and Hybrid Classes",
+      "Mock Tests",
+      "In collaboration with a leading New Zealand review centre",
+      "Expert-Led Prep"
+    ],
+    "stat_highlight": "100% Pass Rate",
+    "related_pathways": ["new-zealand-rn"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "English Proficiency",
+    "slug": "english-proficiency",
+    "imagePosition": "top",
+    "features": [
+      "IELTS Academic, PTE Academic, TOEFL iBT, OET",
+      "Physical Classes Available"
+    ],
+    "stat_highlight": "99.9% Pass Rate",
+    "related_pathways": ["ireland-rn"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "German Language",
+    "slug": "german-language",
+    "imagePosition": "top",
+    "features": [
+      "Online and In-Person A1–B2 Classes Nationwide",
+      "Intensive Exam Coaching"
+    ],
+    "stat_highlight": null,
+    "related_pathways": ["germany-nursing", "pflege-ausbildung"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "Prometric Exam Preparation (UAE & Qatar)",
+    "slug": "prometric-uae-qatar",
+    "imagePosition": "top",
+    "features": [
+      "DHA and DOH/HAAD exam prep",
+      "Online coaching and mock tests",
+      "Question banks",
+      "Qatar Prometric licensing prep with online classes and practice tests"
+    ],
+    "stat_highlight": null,
+    "related_pathways": ["dha-dubai", "doh-abu-dhabi", "moh-uae", "moph-qatar"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "Saudi Licensing Exams Preparation (KSA)",
+    "slug": "saudi-licensing-ksa",
+    "imagePosition": "top",
+    "features": [
+      "SCFHS licensing exam prep",
+      "Online training and remote mock exams",
+      "Question banks",
+      "SNLE-specific review courses and licensing guidance"
+    ],
+    "stat_highlight": null,
+    "related_pathways": ["scfhs-ksa"],
+    "cta_label": "Apply Now"
+  },
+  {
+    "name": "MOHAP Preparation",
+    "slug": "mohap-preparation",
+    "imagePosition": "top",
+    "features": [
+      "UAE Ministry of Health exam review",
+      "Specialty-specific coaching",
+      "Exam simulations"
+    ],
+    "stat_highlight": null,
+    "related_pathways": ["moh-uae"],
+    "cta_label": "Apply Now"
+  }
+]

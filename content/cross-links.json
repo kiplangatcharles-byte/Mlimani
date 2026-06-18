@@ -1,0 +1,15 @@
+[
+  { "pathway_slug": "nclex-usa",         "course_slugs": ["nclex-online-review"] },
+  { "pathway_slug": "nclex-canada",      "course_slugs": ["cba-sla-prep"] },
+  { "pathway_slug": "nmc-uk",            "course_slugs": ["nmc-cbt", "uk-osce"] },
+  { "pathway_slug": "aurn-program",      "course_slugs": ["osce-australia"] },
+  { "pathway_slug": "ireland-rn",        "course_slugs": ["english-proficiency"] },
+  { "pathway_slug": "new-zealand-rn",    "course_slugs": ["nz-iqn-prep"] },
+  { "pathway_slug": "germany-nursing",   "course_slugs": ["german-language"] },
+  { "pathway_slug": "pflege-ausbildung", "course_slugs": ["german-language"] },
+  { "pathway_slug": "dha-dubai",         "course_slugs": ["prometric-uae-qatar"] },
+  { "pathway_slug": "doh-abu-dhabi",     "course_slugs": ["prometric-uae-qatar"] },
+  { "pathway_slug": "moh-uae",           "course_slugs": ["prometric-uae-qatar", "mohap-preparation"] },
+  { "pathway_slug": "moph-qatar",        "course_slugs": ["prometric-uae-qatar"] },
+  { "pathway_slug": "scfhs-ksa",         "course_slugs": ["saudi-licensing-ksa"] }
+]
